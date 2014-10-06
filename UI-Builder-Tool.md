@@ -17,9 +17,9 @@ Potential
 UIBuilder allows to shorten the time for eigher interface development or the whole utility development.
 
 ### Samples
-Advance renaming tool - http://neill3d.com/utilita-prodvinutogo-pereimenovaniya
-Pose snapshots - http://neill3d.com/mobu-script-pose-shots
-Labeling skeleton – http://neill3d.com/markers-renamer-script-by-the-uibuilder
+* Advance renaming tool - http://neill3d.com/utilita-prodvinutogo-pereimenovaniya
+* Pose snapshots - http://neill3d.com/mobu-script-pose-shots
+* Labeling skeleton – http://neill3d.com/markers-renamer-script-by-the-uibuilder
 
 ## Description
 
