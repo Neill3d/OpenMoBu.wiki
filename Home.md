@@ -2,7 +2,7 @@ Welcome to the OpenMoBu wiki!
 
  Open source plugins and scripts for Autodesk MotionBuilder.  
 
-[[Configuration Application]] - helpful application to manage plugins and scripts startup paths 
+[[Configurate Path Application]] - helpful application to manage plugins and scripts startup paths 
 
 
 
