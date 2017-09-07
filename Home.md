@@ -1,3 +1,12 @@
 Welcome to the OpenMoBu wiki!
 
-[[Configuration Application]]
+ Open source plugins and scripts for Autodesk MotionBuilder.  
+
+[[Configuration Application]] - helpful application to manage plugins and scripts startup paths 
+
+
+
+## Scripts
+* [[BVH Tool]] - import \ export bvh mocap skeletal animation
+
+In progress...
