@@ -1,1 +1,3 @@
-Welcome to the MoBu wiki!
+Welcome to the OpenMoBu wiki!
+
+[Configuration Application]
