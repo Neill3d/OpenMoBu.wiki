@@ -14,3 +14,11 @@ The App works with environment variables
 **Refresh** - button to check current environment variables set and to update list boxes
 
 **Apply** - checked paths will be added to environment variables, so that motionbuilder will load plugins and script on next launch
+
+### Download
+
+ Compiled windows binary you can find in MoBu\bin folder inside the ConfiguratePath.rar
+
+### Source code
+
+ Source code is written in Delphi XE6
