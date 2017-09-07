@@ -1,3 +1,3 @@
 Welcome to the OpenMoBu wiki!
 
-[Configuration Application]
+[[Configuration Application]]
