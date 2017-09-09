@@ -1,5 +1,5 @@
  When I'm making a prototype or sample, it's done in a hurry and without any thinking of further prospect.
-But let's say we want to use something in production. In that case we should think about at least two important things:
+But let's say we want to use something for production or so. In that case we should think about at least two important things:
 * if the algorithm is quite stable in different scenes and situations. How to test it, some kind of unit testing ?
 * very often we will need to use it in a batch execution, because users in motionbuilder very often are working with tons of data and files.
 * share parts of the algorithm in other scrips or scenarios, make combinations of scenarios
