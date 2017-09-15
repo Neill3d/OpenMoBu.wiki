@@ -9,3 +9,7 @@ In that tool I did an experiment with stereo rendering side by side.
 That is still under construction.
 
 Note! Please turn off Frustum culling to avoid models flickering
+
+Controls
+ RMB (right mouse button) to open a context menu with some options
+ double click to switch between windowed / fullscreen modes
