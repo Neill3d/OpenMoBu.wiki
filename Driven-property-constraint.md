@@ -1,12 +1,22 @@
-Driven property constraint, that will connect property of one object to a property of another object. Plugin works with non activable properties as well.
 
-![](http://neill3d.com/wp-content/uploads/2010/03/drivenConstraint.jpg)
+The main usage is to transfer value of some non animatable property into an animatable property. 
+For exapmple, to control a scale of a box by curve path length.
 
-Open a “testScene”, and in the driven constrain’s setup tab fill the fuilds like on picture. After that You can move box along X axis, that will change camera’s focus distance according to box translation X value.
+### How To Use
 
-### Video
+* Add a Driven Property constraint into the scene
+* Put an object that you want to read property value from into a Source group
+* Put an object that you want to transfer value into a Constrain group
+* Switch to Setup tab in the Constraint UI Layout
+* Drag and drop the source object once again but this time into a first container
+* Drag and drop the constrain object into a second container
+* Choose a property for the source and destination. An example is shown on the picture
+* Activate the constraint and the value from the source object's property will be written into the destination object's property
 
-[Simple usage example](https://www.youtube.com/watch?v=jSqzdz_fkoA)
+### Videos
+
+* [Curve Path Length Example](https://drive.google.com/file/d/1QtuZqPx-RxS-W9v42Tz3nKA_U8V3rR9x/view?usp=share_link)
+* [Simple Camera Property Example](https://www.youtube.com/watch?v=jSqzdz_fkoA)
 
 ### Log
 
