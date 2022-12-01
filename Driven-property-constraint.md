@@ -13,6 +13,12 @@ For exapmple, to control a scale of a box by curve path length.
 * Choose a property for the source and destination. An example is shown on the picture
 * Activate the constraint and the value from the source object's property will be written into the destination object's property
 
+![Example scene](https://github.com/Neill3d/OpenMoBu/blob/master/Documentation/Images/driven_property_constraint.jpg)
+
+### Test Scenes
+
+[Curve Path Length Example](https://github.com/Neill3d/OpenMoBu/blob/master/MB_Scenes/DrivenProperty_CurvePathLength.fbx)
+
 ### Videos
 
 * [Curve Path Length Example](https://drive.google.com/file/d/1QtuZqPx-RxS-W9v42Tz3nKA_U8V3rR9x/view?usp=share_link)
